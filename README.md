@@ -11,26 +11,26 @@ node scripts/update.mjs
 ```
 
 <!-- latest -->
-## Downloads on 2026-11-29
+## Downloads on 2026-11-30
 
 | # | Package | Downloads | vs last week |
 |---|---|---|---|
-| 1 | [zod](https://www.npmjs.com/package/zod) | 41,192,681 | -2.9% |
-| 2 | [esbuild](https://www.npmjs.com/package/esbuild) | 38,925,219 | -1.0% |
-| 3 | [typescript](https://www.npmjs.com/package/typescript) | 38,132,078 | -1.5% |
-| 4 | [vite](https://www.npmjs.com/package/vite) | 26,435,851 | +1.7% |
-| 5 | [react](https://www.npmjs.com/package/react) | 24,436,761 | -2.2% |
-| 6 | [express](https://www.npmjs.com/package/express) | 17,140,967 | -0.6% |
-| 7 | [axios](https://www.npmjs.com/package/axios) | 9,892,188 | -1.1% |
-| 8 | [next](https://www.npmjs.com/package/next) | 7,915,639 | -10.9% |
-| 9 | [webpack](https://www.npmjs.com/package/webpack) | 5,158,944 | -4.5% |
-| 10 | [prisma](https://www.npmjs.com/package/prisma) | 2,254,354 | -4.2% |
-| 11 | [vue](https://www.npmjs.com/package/vue) | 2,147,006 | +2.7% |
-| 12 | [fastify](https://www.npmjs.com/package/fastify) | 2,059,225 | -2.2% |
-| 13 | [@nestjs/core](https://www.npmjs.com/package/@nestjs/core) | 1,773,377 | -6.8% |
-| 14 | [astro](https://www.npmjs.com/package/astro) | 1,318,371 | +1.5% |
-| 15 | [svelte](https://www.npmjs.com/package/svelte) | 908,934 | -0.0% |
-| 16 | [mongoose](https://www.npmjs.com/package/mongoose) | 668,639 | -0.4% |
-| 17 | [koa](https://www.npmjs.com/package/koa) | 643,244 | -2.8% |
-| 18 | [@angular/core](https://www.npmjs.com/package/@angular/core) | 522,447 | +1.1% |
-| 19 | [nuxt](https://www.npmjs.com/package/nuxt) | 286,976 | +2.4% |
+| 1 | [typescript](https://www.npmjs.com/package/typescript) | 72,626,294 | +1.7% |
+| 2 | [zod](https://www.npmjs.com/package/zod) | 72,211,725 | -2.1% |
+| 3 | [esbuild](https://www.npmjs.com/package/esbuild) | 70,568,944 | +1.9% |
+| 4 | [vite](https://www.npmjs.com/package/vite) | 46,618,244 | +3.4% |
+| 5 | [react](https://www.npmjs.com/package/react) | 43,324,830 | +0.4% |
+| 6 | [express](https://www.npmjs.com/package/express) | 34,479,712 | +3.0% |
+| 7 | [axios](https://www.npmjs.com/package/axios) | 25,136,693 | +2.3% |
+| 8 | [next](https://www.npmjs.com/package/next) | 14,085,951 | -5.8% |
+| 9 | [webpack](https://www.npmjs.com/package/webpack) | 12,895,243 | +2.0% |
+| 10 | [vue](https://www.npmjs.com/package/vue) | 4,526,741 | +3.9% |
+| 11 | [@nestjs/core](https://www.npmjs.com/package/@nestjs/core) | 4,220,086 | -0.1% |
+| 12 | [prisma](https://www.npmjs.com/package/prisma) | 4,101,004 | -2.0% |
+| 13 | [fastify](https://www.npmjs.com/package/fastify) | 3,958,637 | +2.5% |
+| 14 | [astro](https://www.npmjs.com/package/astro) | 2,038,713 | +3.0% |
+| 15 | [svelte](https://www.npmjs.com/package/svelte) | 1,682,265 | -0.7% |
+| 16 | [koa](https://www.npmjs.com/package/koa) | 1,681,606 | -1.0% |
+| 17 | [@angular/core](https://www.npmjs.com/package/@angular/core) | 1,545,573 | +4.2% |
+| 18 | [mongoose](https://www.npmjs.com/package/mongoose) | 1,533,442 | +3.5% |
+| 19 | [nuxt](https://www.npmjs.com/package/nuxt) | 636,290 | +9.3% |
